@@ -1,0 +1,3 @@
+//archivo de Lectura del DataSet
+Local := leer C:\Users\orangel\workspace\Proyecto_seguros_1226
+//fin
